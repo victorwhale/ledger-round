@@ -1,0 +1,94 @@
+{
+  "unit": "original/float_utils.py",
+  "files": 1,
+  "fingerprint": "60d47ae4d5b1c5ed",
+  "file_sha256": {
+    "original/float_utils.py": "ab7d51a44033792414dc63f598517ee76b922f76b2de9fa3eeb977ab78d7a962"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": "UTC"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "en_US.UTF-8"
+  },
+  "cases": 8436,
+  "cases_hash": "ceacf54208d517c3",
+  "coverage": {
+    "lines": 155,
+    "reached": 120,
+    "files": [
+      {
+        "file": "original/float_utils.py",
+        "lines": 155,
+        "reached": 120,
+        "missed": "61, 69, 160, 167, 205, 213, 268, 276, 391-392, 400, 429-431, 433-439, 442-452, 454-455, 461"
+      }
+    ]
+  },
+  "generated": 8436,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "reach": {
+    "outcomes": 58,
+    "reached": 51,
+    "unreached": [
+      {
+        "file": "original/float_utils.py",
+        "line": 427,
+        "column": 4,
+        "condition": "__name__ == \"[hidden]\"",
+        "never": "true"
+      }
+    ],
+    "never_evaluated": [
+      {
+        "file": "original/float_utils.py",
+        "line": 436,
+        "column": 12,
+        "condition": "result != expected",
+        "never": "evaluated"
+      },
+      {
+        "file": "original/float_utils.py",
+        "line": 451,
+        "column": 37,
+        "condition": "f != 0",
+        "never": "evaluated"
+      },
+      {
+        "file": "original/float_utils.py",
+        "line": 451,
+        "column": 48,
+        "condition": "sign == -1",
+        "never": "evaluated"
+      }
+    ],
+    "tried": 600,
+    "kept": 2
+  },
+  "runtime": {
+    "program": "python3",
+    "version": "Python 3.14.5"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      ".",
+      "--inputs",
+      "../inputs/float_utils.jsonl"
+    ],
+    "cwd": "."
+  }
+}

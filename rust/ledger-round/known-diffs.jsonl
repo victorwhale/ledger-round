@@ -1,0 +1,4 @@
+{"fn":"float_round","when":"int-beyond-i64","reason":"a precision given as an int beyond 64 bits raises OverflowError in the port; the original answers or raises another error"}
+{"fn":"float_is_zero","when":"int-beyond-i64","reason":"a precision given as an int beyond 64 bits raises OverflowError in the port; the original answers or raises another error"}
+{"fn":"float_compare","when":"int-beyond-i64","reason":"a precision given as an int beyond 64 bits raises OverflowError in the port; the original answers or raises another error"}
+{"fn":"float_div","when":"int-beyond-i64","reason":"a precision given as an int beyond 64 bits raises OverflowError in the port; the original answers or raises another error"}

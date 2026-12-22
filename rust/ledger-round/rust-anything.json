@@ -1,0 +1,328 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "original/float_utils.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "ledger-round",
+  "exports": [
+    {
+      "name": "float_round",
+      "file": "original/float_utils.py",
+      "line": 72,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        },
+        {
+          "name": "precision_rounding",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        },
+        {
+          "name": "rounding_method",
+          "ts_type": "RoundingMethod",
+          "optional": true,
+          "rest": false,
+          "default": "'HALF-UP'",
+          "positional_only": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_is_zero",
+      "file": "original/float_utils.py",
+      "line": 170,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        },
+        {
+          "name": "precision_rounding",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_compare",
+      "file": "original/float_utils.py",
+      "line": 216,
+      "params": [
+        {
+          "name": "value1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "value2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        },
+        {
+          "name": "precision_rounding",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_div",
+      "file": "original/float_utils.py",
+      "line": 279,
+      "params": [
+        {
+          "name": "value1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "value2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        },
+        {
+          "name": "precision_rounding",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "positional_only": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_repr",
+      "file": "original/float_utils.py",
+      "line": 313,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_split_str",
+      "file": "original/float_utils.py",
+      "line": 332,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "float_split",
+      "file": "original/float_utils.py",
+      "line": 358,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        },
+        {
+          "name": "precision_digits",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "positional_only": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "domain": {
+    "params": {
+      "float_repr": {
+        "precision_digits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          20,
+          30,
+          100,
+          300,
+          308,
+          320,
+          400,
+          -1
+        ]
+      },
+      "float_split": {
+        "precision_digits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          20,
+          30,
+          100,
+          300,
+          308,
+          320,
+          400,
+          -1
+        ]
+      },
+      "float_split_str": {
+        "precision_digits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12,
+          15,
+          16,
+          20,
+          30,
+          100,
+          300,
+          308,
+          320,
+          400,
+          -1
+        ]
+      }
+    }
+  }
+}
