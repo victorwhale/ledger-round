@@ -34,6 +34,7 @@ python3 checks/mistakes.py       # puts seven mistakes into the port and sees ea
 | Recorded calls (amounts, ties, odd steps, errors) | 8,424 of 8,436 identical, 12 accepted (below) |
 | Random calls, half of them on or next to a tie, macOS arm64 | 40,000,000 (seeds 1 to 8), none different |
 | The same on Linux arm64 (glibc 2.36) | 3,000,000 (seed 5), none different |
+| The same in [CI](https://github.com/victorwhale/ledger-round/actions), on Linux x86-64, Linux arm64 and macOS arm64 | 3,000,000 on each, none different |
 | Seven mistakes put into the port on purpose | all seven reported on macOS, six on Linux, where the seventh changes nothing |
 
 "Identical" means the same bits, the same type (`3` is not `3.0`, `-0.0` is not `0.0`) and the
@@ -70,7 +71,7 @@ The comparison covers floats, and ints up to 2^53. Outside of that the port is n
   `TypeError`, and a `Decimal` or `Fraction` step raises `TypeError` where the original accepts it.
 - `float_split` with thousands of digits answers where Python refuses to parse such a long int.
 - `json_float_round` is not ported: the module does not list it in `__all__`.
-- Checked on arm64 only so far.
+- Not checked on Windows.
 
 ## How it was made
 
